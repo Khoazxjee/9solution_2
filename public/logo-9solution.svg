@@ -1,0 +1,20 @@
+<svg width="980" height="260" viewBox="0 0 980 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="56" x2="204" y1="32" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6DFA8"/>
+      <stop offset="0.52" stop-color="#BE9340"/>
+      <stop offset="1" stop-color="#8F692B"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="64" x2="216" y1="204" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F6B73"/>
+      <stop offset="1" stop-color="#91D5D1"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="224" height="224" rx="56" fill="#171411"/>
+  <path d="M130 58c-41.4 0-74 29.44-74 68.4 0 38.28 30.2 64.8 69.52 64.8 13.08 0 24.28-2.88 33.88-8.24-11.6 21.84-32.72 34.32-61.4 36.08" stroke="url(#gold)" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M130.32 94.64c19.68 0 34.96 14.04 34.96 32.4 0 18.44-15.28 32.44-34.96 32.44-19.8 0-35.12-14-35.12-32.44 0-18.36 15.32-32.4 35.12-32.4Z" stroke="#FFF7E8" stroke-width="16.8"/>
+  <path d="M76 169.2c26.8 23.6 76.6 26.2 108.2 3.28 17.68-12.8 20.08-31 7.12-42.72-11.6-10.48-34.16-11.6-53.4-2.52" stroke="url(#teal)" stroke-width="11.2" stroke-linecap="round"/>
+  <path d="M190.6 75.4h.4" stroke="#F6DFA8" stroke-width="20" stroke-linecap="round"/>
+  <text x="296" y="160" fill="#171411" font-family="Segoe UI Variable Display, Aptos Display, Helvetica Neue, Arial, sans-serif" font-size="94" font-weight="650" letter-spacing="-1">9Solution</text>
+  <text x="303" y="202" fill="#8F692B" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="7">SAAS · WORKFLOW · DIGITAL OPS</text>
+</svg>
